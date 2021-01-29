@@ -1,4 +1,4 @@
-![interface](../img/TactJam_Interface_v.1.1.2.png)
+![interface](https://github.com/TactileVision/TactJam-TEI2021/wiki/img/TactJam_Interface_v.1.1.2.png)
 
 The TactJam dev kit (v1) has a rather simple interface:
 
