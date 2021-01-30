@@ -12,3 +12,11 @@
   - one cable to power the TactJam dev kit (no data lines needed for this purpose)
   - one cable to transfer data between your PC and the TactJam dev kit
 - PC with Linux, Windows, or macOS
+
+
+## How to connect
+
+1. connect the power supply
+2. connect the ESP with the computer
+3. start the client
+4. enjoy jamming
