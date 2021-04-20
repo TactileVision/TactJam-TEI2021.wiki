@@ -62,7 +62,7 @@ In this mode, you can press buttons to actuate all the actuators and experience 
 </p>
 
 In contrast with the _jamming_ mode, the _recording_ mode enables one to... record tactons 🤯.
-You can press the record button (left button in the center), then record a tacton by pressing buttons linked to actuators, and finishing recording by pressing again the record button. To play back this tacton back, you can press the play button (middle button in the center). You can also loop the playback by pressing the loop button (right button in the center) and press the play button again.
+You can press the record button (left button in the center), then record a tacton by pressing buttons linked to actuators, and finishing recording by pressing again the record button. To play back this tacton, you can press the play button (middle button in the center). You can also loop the playback by pressing the loop button (right button in the center) and press the play button again.
 The TactJam device enables to record three tactons at once for facilitating comparison using _slots_. You can choose the slot in which you are currently recording a tacton by rotating the right-most dial.  
 
 
