@@ -12,13 +12,17 @@ This part is a bit more tricky as it requires you to download a software, instal
 3. To do this, we need the [Platform IO](https://platformio.org/) plugin. You can follow the installation instruction on [this page](https://docs.platformio.org/en/latest/integration/ide/vscode.html#installation).
 4. Once the plugin is installed, you should be able to detect your device. Connect it through USB, and go to the `device panel` of the Platform IO (see image below). If you do not see the device connected, you are likely missing the driver to detect it. You can download and install the driver from [this page](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
 
-![Platform IO - Device panel](https://user-images.githubusercontent.com/5594020/115366989-0f773800-a1c6-11eb-9b77-a1a539fde989.jpg)
+<p align="center">
+<img alt="Platform IO - Device panel" src="https://user-images.githubusercontent.com/5594020/115366989-0f773800-a1c6-11eb-9b77-a1a539fde989.jpg" width="800"/>
+</p>
 
 5. Once you can detect the device, you can open the project you downloaded on step 1. with the Platform IO plugin. Go to the "Projects" menu of the "PIO Home" tab (similar to the step above), then click on "Add Existing" in the top-right corner. Go to the folder where you downloaded the source code, and select the `TACT` folder inside it as the root folder of the project.
 6. Once the project opened, open the `platformio.ini` file and update the upload port to the one used by your machine. For example, `upload port = COM4` or `upload_port = /dev/cu.SLAB_USBtoUART` (you can check which port is used on step 4.)
 7. Almost there 💪. You should now be able to build the source code by clicking on the check mark icon at the bottom of the window *see image below). If the build is successful, you can upload the binaries by clicking the arrow icon next to the checkmark (see image below).
 
-![Platform IO - Build and Flash](https://user-images.githubusercontent.com/5594020/115370116-0b004e80-a1c9-11eb-976a-6c16d0ffb149.jpg)
+<p align="center">
+<img alt="Platform IO - Build and Flash" src="https://user-images.githubusercontent.com/5594020/115370116-0b004e80-a1c9-11eb-976a-6c16d0ffb149.jpg"/>
+</p>
 
 8. If everything worked, your TactJam device should now be ready to use! Enjoy 😎 
 
@@ -36,19 +40,25 @@ To install the GUI follow this [link](https://github.com/TactileVision/TactJam-c
 
 The TactJam device provides three modes: a _jamming_ mode in which you can quickly test tacton variants, a _recording_ mode to save the tactons and play them back, and a _data transfer_ mode to send and receive tactons from the GUI (see image below). You can switch between modes using the left-most dial of the device.
 
-![Device - Layout and Functionalities](https://user-images.githubusercontent.com/5594020/115373049-c7f3aa80-a1cb-11eb-918e-6716a588c2ac.png)
+<p align="center">
+<img alt="Device - Layout and Functionalities" src="https://user-images.githubusercontent.com/5594020/115373049-c7f3aa80-a1cb-11eb-918e-6716a588c2ac.png" width="700"/>
+</p>
 
 
 ### Jamming Mode
 
-![Jamming mode](https://user-images.githubusercontent.com/5594020/115374101-cf678380-a1cc-11eb-983c-7bc2a586bd2a.png)
+<p align="center">
+<img alt="Jamming mode" src="https://user-images.githubusercontent.com/5594020/115374101-cf678380-a1cc-11eb-983c-7bc2a586bd2a.png" width="550"/>
+</p>
 
 In this mode, you can press buttons to actuate all the actuators and experience tacton variants quickly. You can change the amplitude of the vibrations by rotating the dial in the center of the device. 
 
 
 ### Recording Mode
 
-![Recording Mode](https://user-images.githubusercontent.com/5594020/115374182-dee6cc80-a1cc-11eb-80ae-7e04de83db86.png)
+<p align="center">
+<img alt="Recording Mode" src="https://user-images.githubusercontent.com/5594020/115374182-dee6cc80-a1cc-11eb-80ae-7e04de83db86.png" width="550"/>
+</p>
 
 In contrast with the _jamming_ mode, the _recording_ mode enables one to... record tactons 🤯.
 You can press the record button (left button in the center), then record a tacton by pressing buttons linked to actuators, and finishing recording by pressing again the record button. To play back this tacton back, you can press the play button (middle button in the center). You can also loop the playback by pressing the loop button (right button in the center) and press the play button again.
@@ -57,6 +67,8 @@ The TactJam device enables to record three tactons at once for facilitating comp
 
 ### Data Transfer Mode
 
-![Data Transfer Mode](https://user-images.githubusercontent.com/5594020/115374240-ee661580-a1cc-11eb-965c-40ef87363e5b.png)
+<p align="center">
+<img alt="Data Transfer Mode" src="https://user-images.githubusercontent.com/5594020/115374240-ee661580-a1cc-11eb-965c-40ef87363e5b.png" width="550"/>
+</p>
 
 Finally, to keep track of your work, you can connect the device to the TactJam GUI and save your tactons there. By plugin your device through USB to your computer with the running GUI, the device will connect automatically (a message should appear on the GUI). You can then _send_ a tacton to the GUI by pressing the send button (left button in the center) if a tacton is present in the current slot. Similarly, you can _receive_ a tacton from the GUI by pressing the receive button (middle button in the center).
