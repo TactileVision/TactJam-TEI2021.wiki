@@ -3,12 +3,6 @@ On this page, we explain all the steps to install the required components for fu
 
 # Installation
 
-
-## Installing the TactJam GUI
-
-This is the simplest part of the procedure. You can go to the following [link](https://github.com/TactileVision/TactJam-client/releases) and download the latest executable for your machine (.exe for Windows, .dmg for OS X, .tar.gz for Linux distributions).
-
-
 ## Flashing the TactJam Firmware on the device
 
 This part is a bit more tricky as it requires you to download a software, install required plugins, then open the source code of the TactJam firmware, and finally flash the code on the device. But no worries, we'll go through that together 🤝
@@ -27,3 +21,42 @@ This part is a bit more tricky as it requires you to download a software, instal
 ![Platform IO - Build and Flash](https://user-images.githubusercontent.com/5594020/115370116-0b004e80-a1c9-11eb-976a-6c16d0ffb149.jpg)
 
 8. If everything worked, your TactJam device should now be ready to use! Enjoy 😎 
+
+
+
+## Installing the TactJam GUI
+
+The TactJam device is standalone, hence you do not need to install the GUI to use it. The GUI, however, enables you to visualize tactons, document them, and share them with others. It also enables you to download tactons from others, and experience them with your body!
+To install the GUI follow this [link](https://github.com/TactileVision/TactJam-client/releases) and download the latest executable for your machine (.exe for Windows, .dmg for OS X, .tar.gz for Linux distributions).
+
+
+
+
+# Jamming and Designing with TactJam
+
+The TactJam device provides three modes: a _jamming_ mode in which you can quickly test tacton variants, a _recording_ mode to save the tactons and play them back, and a _data transfer_ mode to send and receive tactons from the GUI (see image below). You can switch between modes using the left-most dial of the device.
+
+![Device - Layout and Functionalities](https://user-images.githubusercontent.com/5594020/115373049-c7f3aa80-a1cb-11eb-918e-6716a588c2ac.png)
+
+
+### Jamming Mode
+
+![Jamming mode](https://user-images.githubusercontent.com/5594020/115374101-cf678380-a1cc-11eb-983c-7bc2a586bd2a.png)
+
+In this mode, you can press buttons to actuate all the actuators and experience tacton variants quickly. You can change the amplitude of the vibrations by rotating the dial in the center of the device. 
+
+
+### Recording Mode
+
+![Recording Mode](https://user-images.githubusercontent.com/5594020/115374182-dee6cc80-a1cc-11eb-80ae-7e04de83db86.png)
+
+In contrast with the _jamming_ mode, the _recording_ mode enables one to... record tactons 🤯.
+You can press the record button (left button in the center), then record a tacton by pressing buttons linked to actuators, and finishing recording by pressing again the record button. To play back this tacton back, you can press the play button (middle button in the center). You can also loop the playback by pressing the loop button (right button in the center) and press the play button again.
+The TactJam device enables to record three tactons at once for facilitating comparison using _slots_. You can choose the slot in which you are currently recording a tacton by rotating the right-most dial.  
+
+
+### Data Transfer Mode
+
+![Data Transfer Mode](https://user-images.githubusercontent.com/5594020/115374240-ee661580-a1cc-11eb-965c-40ef87363e5b.png)
+
+Finally, to keep track of your work, you can connect the device to the TactJam GUI and save your tactons there. By plugin your device through USB to your computer with the running GUI, the device will connect automatically (a message should appear on the GUI). You can then _send_ a tacton to the GUI by pressing the send button (left button in the center) if a tacton is present in the current slot. Similarly, you can _receive_ a tacton from the GUI by pressing the receive button (middle button in the center).
