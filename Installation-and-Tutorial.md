@@ -31,6 +31,7 @@ This part is a bit more tricky as it requires you to download a software, instal
 ## Installing the TactJam GUI
 
 The TactJam device is standalone, hence you do not need to install the GUI to use it. The GUI, however, enables you to visualize tactons, document them, and share them with others. It also enables you to download tactons from others, and experience them with your body! 🧍‍♂️🧍🧍‍♀️
+
 To install the GUI follow this [link](https://github.com/TactileVision/TactJam-client/releases) and download the latest executable for your machine (.exe for Windows, .dmg for OS X, .tar.gz for Linux distributions).
 
 
