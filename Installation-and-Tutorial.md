@@ -17,14 +17,19 @@ On this page, we explain all the steps to install the required components for fu
   - one cable to transfer data between your PC and the TactJam dev kit
 - computer with Linux, Windows, or macOS
 
-
-# Assemble the Device
+## Assemble the Device
 
 1. Unpack every part and check for any visible damage. In case of any damage don’t move on to next step.
 2. Unscrew the bottom plate.
 3. Plug the ESP dev board onto the headers of the bottom side of the TactJam PCB.
 4. Plug the actuator cables into the JST connectors on the bottom side of the TactJam PCB.
 5. Screw the back plate back onto the TactJam PCB.
+
+
+## How to connect
+
+1. connect the power supply with the PCB
+2. connect the ESP to the computer
 
 
 
