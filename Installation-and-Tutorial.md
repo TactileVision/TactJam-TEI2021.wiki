@@ -29,7 +29,7 @@ This part is a bit more tricky as it requires you to download a software, instal
 
 5. Once you can detect the device, you can open the project you downloaded on step 1. with the Platform IO plugin. Go to the "Projects" menu of the "PIO Home" tab (similar to the step above), then click on "Add Existing" in the top-right corner. Go to the folder where you downloaded the source code, and select the `TACT` folder inside it as the root folder of the project.
 6. Once the project opened, open the `platformio.ini` file and update the upload port to the one used by your machine. For example, `upload port = COM4` or `upload_port = /dev/cu.SLAB_USBtoUART` (you can check which port is used on step 4.)
-7. Almost there 💪. You should now be able to build the source code by clicking on the check mark icon at the bottom of the window *see image below). If the build is successful, you can upload the binaries by clicking the arrow icon next to the checkmark (see image below).
+7. Almost there 💪. You should now be able to build the source code by clicking on the check mark icon at the bottom of the window *see image below). If the build is successful, you can upload the binaries by clicking the arrow icon next to the checkmark (see image below). **Note**, if you get a timeout error while uploading the firmware try again and push the **BOOT** button on the ESP32 (left side of the USB connector) for a second. This should do the trick. If you still get timeout errors, unscrew the back plate and unmount the ESP32 from the device's pin headers.
 
 <p align="center">
 <img alt="Platform IO - Build and Flash" src="https://user-images.githubusercontent.com/5594020/115370116-0b004e80-a1c9-11eb-976a-6c16d0ffb149.jpg"/>
