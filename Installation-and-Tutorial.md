@@ -7,7 +7,7 @@ On this page, we explain all the steps to install the required components for fu
 
 This part is a bit more tricky as it requires you to download a software, install required plugins, then open the source code of the TactJam firmware, and finally flash the code on the device. But no worries, we'll go through that together 🤝
 
-1. Get the firmware source code: **choose your preferred option** (*spoiler, option 1 is*)
+1. Get the firmware source code: **choose your preferred option** *(spoiler, option 1 is the easier one 😉)*
     - **Option 1:** use git
         1. Open the Terminal and navigate to a directory where you want to clone the repository into.
         2. Type the following git command: `git clone --recurse-submodules https://github.com/TactileVision/TactJam-firmware.git`
