@@ -7,9 +7,18 @@ On this page, we explain all the steps to install the required components for fu
 
 This part is a bit more tricky as it requires you to download a software, install required plugins, then open the source code of the TactJam firmware, and finally flash the code on the device. But no worries, we'll go through that together 🤝
 
-1. Go to the firmware repository ([TactJam Firmware](https://github.com/TactileVision/TactJam-firmware)). You can get the source code in two ways:
-    - select the "main" branch (dropdown menu at the top-left), then download the source code (click on the green button named "code", then "download zip")
-    - **or** download the [latest release](https://github.com/TactileVision/TactJam-firmware/releases) as ZIP archive
+1. Get the firmware source code: **choose your preferred option** (*spoiler, option 1 is*)
+    - **Option 1:** use git
+        1. Open the Terminal and navigate to a directory where you want to clone the repository into.
+        2. Type the following git command: `git clone --recurse-submodules https://github.com/TactileVision/TactJam-firmware.git`
+    - **Option 2:** download from GitHub manually
+        1. In your browser go to the repository [TactJam Firmware](https://github.com/TactileVision/TactJam-firmware).
+        2. Select the "main" branch (dropdown menu at the top-left), then download the source code (click on the green button named "code", then "download zip") **or** download the [latest release](https://github.com/TactileVision/TactJam-firmware/releases) as ZIP archive.
+        3. Unzip the archive to a directory of your choice.
+        4. In your browser go to the repository [libvtp](https://github.com/lhinderberger/libvtp/tree/b4c3ca4e15f5ba8608e3869d12aac0f3847471c2).
+        5. Download the source code (click on the green button named "code", then "download zip").
+        6. Unzip the archive into `TACT/lib/` directory inside the TactJam Firmware.
+        7. Rename the unzipped folder to **libvtp**.
 2. Next, download the [Visual Code Studio](https://code.visualstudio.com/) software and install it. This software will help you connecting to the device via USB and flash the code to make everything run smoothly 😌 
 3. To do this, we need the [Platform IO](https://platformio.org/) plugin. You can follow the installation instruction on [this page](https://docs.platformio.org/en/latest/integration/ide/vscode.html#installation).
 4. Once the plugin is installed, you should be able to detect your device. Connect it through USB, and go to the `device panel` of the Platform IO (see image below). If you do not see the device connected, you are likely missing the driver to detect it. You can download and install the driver from [this page](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
